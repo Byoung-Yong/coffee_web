@@ -175,3 +175,6 @@ html[lang=ko] .mag-copy h3,html[lang=ko] .mag-copy p,html[lang=ko] .feature-deck
  .sensory-acid,.sensory-head{font-size:11px}
  .figure-table{font-size:11px}
 }
+
+/* Keep editorial image provenance in source, omit repetitive display captions. */
+.story-photo > figcaption, .top-disclosure { display: none; }
